@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - Victor e Valentina</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f2a44;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .login-box {
+      width: 350px;
+      padding: 30px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+
+    .login-box h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #0f2a44;
+      font-family: Castellar, serif;
+    }
+
+    .login-box input {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    .login-box button {
+      width: 100%;
+      padding: 12px;
+      background: #0f2a44;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+    .login-box button:hover {
+      background: #163d63;
+    }
+
+    .login-box a {
+      display: block;
+      text-align: center;
+      margin-top: 10px;
+      text-decoration: none;
+      color: #0f2a44;
+      font-size: 13px;
+    }
+
+    .login-box a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-box">
+    <h2>Victor e Valentina</h2>
+
+    <!-- FORMULÁRIO DE LOGIN -->
+    <form action="login.php" method="POST">
+      
+      <input 
+      type="email" 
+      name="email" 
+      placeholder="Seu e-mail" 
+      required>
+
+      <input 
+      type="password" 
+      name="senha" 
+      placeholder="Sua senha" 
+      required>
+
+      <button type="submit">Entrar</button>
+
+    </form>
+
+    <!-- ESQUECEU SENHA -->
+    <a href="https://wa.me/5513991372530" target="_blank">
+      Esqueceu a senha? Fale comigo no WhatsApp
+    </a>
+
+  </div>
+
+</body>
+</html>

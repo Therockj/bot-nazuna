@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+body{
+margin:0;
+height:100vh;
+background:linear-gradient(135deg,#0b3d91,#062b63);
+display:flex;
+align-items:center;
+justify-content:center;
+font-family:Arial, sans-serif;
+}
+.login-box{
+background:white;
+width:350px;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+text-align:center;
+}
+h1{
+font-family:Castellar, Arial;
+margin-bottom:20px;
+color:#0b3d91;
+}
+.login-box input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:10px;
+border:1px solid #ccc;
+font-size:15px;
+}
+.login-box button{
+width:100%;
+padding:12px;
+border:none;
+background:#0b3d91;
+color:white;
+border-radius:12px;
+cursor:pointer;
+font-size:16px;
+margin-top:10px;
+}
+.login-box button:hover{background:#062b63}
+.login-box a{
+display:block;
+margin-top:15px;
+text-decoration:none;
+color:#0b3d91;
+font-size:14px;
+}
+</style>
+</head>
+<body>
+
+
+<div class="login-box">
+<h1>Victor e Valentina</h1>
+
+
+<input id="nome" placeholder="Seu nome">
+<input id="email" type="email" placeholder="Seu email">
+<input id="senha" type="password" placeholder="Sua senha">
+
+
+<button onclick="salvar()">Entrar / Cadastrar</button>
+
+
+<a href="https://wa.me/5513991372530?text=Oi,%20esqueci%20minha%20senha%20da%20loja%20Victor%20e%20Valentina">Esqueceu a senha?</a>
+</div>
+
+
+<script>
+function salvar(){
+if(nome.value=='' || email.value=='' || senha.value==''){
+alert('Preencha todos os campos');
+return;
+}
+
+
+let usuarios = JSON.parse(localStorage.getItem('usuarios')) || [];
+usuarios.push({nome: nome.value, email: email.value, senha: senha.value});
+localStorage.setItem('usuarios', JSON.stringify(usuarios));
+
+
+alert('Cadastro realizado com sucesso!');
+window.location='index.html';
+}
+</script>
+
+
+</body>
+</html>
+
+
+/* banco.json */
+[
+{"nome":"exemplo","email":"teste@gmail.com","senha":"123"}
+]

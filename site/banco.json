@@ -1,0 +1,44 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Admin Victor",
+      "email": "admin@gmail.com",
+      "senha": "123456"
+    }
+  ],
+  "produtos": [
+    {
+      "id": 1,
+      "marca": "Natura",
+      "nome": "Perfume Kaiak",
+      "preco": 89.90,
+      "imagem": "kaiak.jpg",
+      "estoque": 20
+    },
+    {
+      "id": 2,
+      "marca": "Avon",
+      "nome": "Batom Matte",
+      "preco": 24.90,
+      "imagem": "batom.jpg",
+      "estoque": 50
+    },
+    {
+      "id": 3,
+      "marca": "O Boticário",
+      "nome": "Malbec",
+      "preco": 149.90,
+      "imagem": "malbec.jpg",
+      "estoque": 15
+    },
+    {
+      "id": 4,
+      "marca": "Eudora",
+      "nome": "Floratta Fleur",
+      "preco": 119.90,
+      "imagem": "floratta.jpg",
+      "estoque": 10
+    }
+  ]
+}
